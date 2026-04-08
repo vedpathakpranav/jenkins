@@ -1,3 +1,5 @@
 a = 2
 b = 2
-print(a+b)
+c = 2
+d = a + b + c
+print(a+b+c)
